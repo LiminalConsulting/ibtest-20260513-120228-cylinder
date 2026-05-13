@@ -1,0 +1,6 @@
+[submodule "Square"]
+	path = Square
+	url = interbrain://fbf298d0-3230-4703-98c9-05390e0e17b6
+[submodule "Circle"]
+	path = Circle
+	url = interbrain://c3b338ac-df87-42bb-820f-2a31d3b2e6ee
